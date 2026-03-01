@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout /t 8 /nobreak)",
+      "Bash(cat:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm install:*)",
+      "Bash(ping:*)",
+      "Bash(ls:*)",
+      "Bash(npm run lint)",
+      "Bash(timeout:*)",
+      "Bash(dir:*)"
+    ]
+  }
+}
